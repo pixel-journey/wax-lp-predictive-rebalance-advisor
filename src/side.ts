@@ -61,3 +61,21 @@ export function distanceToBand(price: bigint, low: bigint, high: bigint): bigint
   const toHigh = high - price;
   return toLow < toHigh ? toLow : toHigh;
 }
+
+/**
+ * Which edge is closer. A tie is the middle of an even span, or either edge
+ * of a one-step band. Outside the band the nearer edge is the one you crossed.
+ * Not a rebalance order.
+ */
+export function nearerEdge(
+  price: bigint,
+  low: bigint,
+  high: bigint,
+): "low" | "high" | "tie" {
+  place(price, low, high);
+  const toLow = price < low ? low - price : price - low;
+  const toHigh = price > high ? price - high : high - price;
+  if (toLow < toHigh) return "low";
+  if (toHigh < toLow) return "high";
+  return "tie";
+}

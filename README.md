@@ -18,6 +18,10 @@ The earlier README described a live product. This tree does not ship that.
 
 The course is [EDUCATION.md](EDUCATION.md). `npm test` runs the rules. `npm run dev` opens the page.
 
+## Distance
+
+One step outside and one step inside are `-1` and `+1`. [DISTANCE-IS-NOT-THE-SIDE.md](DISTANCE-IS-NOT-THE-SIDE.md).
+
 ## Queries
 
 `executed` is false. This repo did not call any host. No transaction is invented.

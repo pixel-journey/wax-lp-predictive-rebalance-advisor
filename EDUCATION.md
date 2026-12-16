@@ -55,6 +55,10 @@ npm test
 
 ---
 
+## Distance is not the side
+
+One step below the low is distance `-1`. One step inside is `+1`. Same steps, different side. The middle of 10 to 20 is a tie. [DISTANCE-IS-NOT-THE-SIDE.md](DISTANCE-IS-NOT-THE-SIDE.md).
+
 ## Masterclass
 
 Concentrated liquidity products need more than a three-way label (depth, fees, IL). This file only classifies a price relative to two integers you supplied.
